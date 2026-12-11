@@ -64,7 +64,7 @@
 
 const CONFIG = {
   // 통합 사이트를 실제 수정한 날짜. 미입력 시 "" 유지
-  lastUpdated: "",
+  lastUpdated: "2026.12.11",
 
   // 제작자 이름
   author: "임승현",
