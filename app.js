@@ -64,9 +64,10 @@
 
 const CONFIG = {
   // 통합 사이트를 실제 수정한 날짜. 미입력 시 "" 유지
-  lastUpdated: "261211",
+  lastUpdated: "",
 
   // 제작자 이름
+  author: "임승현",
 
   // 카카오톡 문의 버튼이 연결될 주소
   kakaoUrl: "https://open.kakao.com/o/sLmVsW0i",
